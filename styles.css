@@ -1,0 +1,11 @@
+body{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    
+}
+.card{
+    width:30px;
+    height: 30px;
+    background-color: blue;
+}
